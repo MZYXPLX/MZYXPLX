@@ -28,4 +28,4 @@ A personal dashboard whose data lives as Markdown files on my own PC, so both I 
 ### Get in touch
 
 Open to freelance and full-time work.
-Portfolio: [mzyxplx.netlify.app](https://mzyxplx.netlify.app/)
+Portfolio: [My Portfolio](https://abdullahfawad.netlify.app)
