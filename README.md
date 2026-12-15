@@ -6,7 +6,7 @@ A model on its own is a demo. I do the engineering that makes it part of a produ
 
 ### Selected work
 
-**[ai-visibility-engine](https://github.com/MZYXPLX/ai-visibility-engine)** · TypeScript, Postgres, MCP
+**[AnswerRank](https://github.com/MZYXPLX/AnswerRank)** · TypeScript, Postgres, MCP
 A backend that tells a business how it shows up in AI answer engines (ChatGPT, Gemini, Perplexity). It asks the engines real buyer questions, stores every answer and reports mention rate, share of voice against competitors, cited domains and sentiment. Multi-brand, with a REST API, an OpenAPI spec and an MCP server so other systems and agents can run scans themselves. 145 tests in CI.
 
 **[claude-paper-trader](https://github.com/MZYXPLX/claude-paper-trader)** · Python, Claude API, GitHub Actions
